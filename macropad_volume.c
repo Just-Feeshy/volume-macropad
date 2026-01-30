@@ -1,7 +1,3 @@
-// macropad_volume.c
-// Build:
-//   cc -O2 -Wall macropad_volume.c -o macropad_volume $(pkg-config --cflags --libs libgpiod)
-//
 // Run (usually needs root unless you set udev permissions):
 //   sudo ./macropad_volume --chip /dev/gpiochip4
 //
