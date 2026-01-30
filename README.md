@@ -31,6 +31,15 @@ GPIO mapping used by the code:
 - `libgpiod` 2.x (with headers)
 - `pkg-config`
 - A `Volume.sh` script that accepts `--inc`, `--dec`, `--toggle`
+- Hyprland-Dots (provides the expected `Volume.sh` layout and behavior)
+
+### Hyprland-Dots dependency
+This project expects the Hyprland-Dots setup because it uses the
+`~/.config/hypr/scripts/Volume.sh` script from that repo. If you are not using
+Hyprland-Dots, you must provide a compatible `Volume.sh` script or point to
+your own script with `SCRIPTS_DIR`.
+
+Hyprland-Dots: `https://github.com/JaKooLit/Hyprland-Dots/tree/main`
 
 ### Build
 ```sh
